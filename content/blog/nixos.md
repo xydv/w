@@ -3,7 +3,7 @@ title = "my nixos experience"
 date = 2026-07-01
 +++
 
-![friendship ended with arch](./../../nixos_1.jpg)
+![friendship ended with arch](./../../nixos.jpg)
 
 its been two months since i installed nixos and i've loved it so far, the nix-shell, flakes (experimental in holy 2026), dev environments using devenv, overlays, package pinning and several other features that i never thought existed (and would've never found out) in an operating system.
 
