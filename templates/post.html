@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+
+{% block title %}{{ page.title }} - aditya{% endblock title %}
+
+{% block content %}
+<h1>{{ page.title }}</h1>
+<p>aditya yadav <br> {{ page.date | date(format="%B %d, %Y") | lower }}</p>
+{{ page.content | safe }}
+{% endblock content %}

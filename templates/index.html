@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block content %}
+{{ section.content | safe }}
+
+<h3>writings</h3>
+{% set blog = get_section(path="blog/_index.md") %}
+<ul>
+  {% for page in blog.pages | slice(end=4) %}
+  <li><em><a href="{{ page.permalink }}">{{ page.title }}</a></em> — {{ page.date | date(format="%b %Y") | lower }}</li>
+  {% endfor %}
+</ul>
+<!--<p><a href="/blog/">view all writings →</a></p>-->
+{% endblock content %}
