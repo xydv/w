@@ -3,7 +3,7 @@
 {% block title %}writings - aditya{% endblock title %}
 
 {% block content %}
-<h1>writings</h1>
+<h2>writings</h2>
 <ul>
   {% for page in section.pages %}
   <li><em><a href="{{ page.permalink }}">{{ page.title }}</a></em> — {{ page.date | date(format="%b %Y") | lower }}</li>
